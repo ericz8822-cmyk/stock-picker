@@ -1,4 +1,4 @@
-def stock_picker (arr)
+def stock_picker(arr)
   possible = Hash.new(0)
   arr.each_with_index do |num, i|
     dif = arr[i, arr.length].max - num
